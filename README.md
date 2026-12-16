@@ -1,1 +1,7 @@
-# hw03-bill
+87
+3
+21
+true
+false
+true
+NaN
